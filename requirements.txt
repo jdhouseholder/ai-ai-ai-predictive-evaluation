@@ -1,0 +1,8 @@
+# Minimal deps for platform inference (model.py + my_model.py + labeling.py).
+# Offline-only deps (torch-measure, datasets, pyarrow, pandas) are intentionally
+# omitted: at inference we load only the precomputed checkpoint + lookups.json,
+# and the private torch_measure GitHub install would fail in the platform sandbox.
+# torch-geometric is gone too: the model is pure torch (message passing removed).
+torch
+transformers>=5.6.2
+accelerate>=1.13.0

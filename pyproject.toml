@@ -1,0 +1,17 @@
+[project]
+name = "predictive-evaluation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.13.0",
+    "datasets>=4.8.4",
+    "pyarrow>=24.0.0",
+    "torch-geometric>=2.7.0",
+    "torch-measure[data]",
+    "transformers>=5.6.2",
+]
+
+[tool.uv.sources]
+torch-measure = { git = "https://github.com/aims-foundations/torch_measure" }
