@@ -10,13 +10,11 @@ logit = lowrank(h_s, h_i) + (ability(h_s) - difficulty(h_i)) + bias
         [+ condition_offset(cond_qwen)] [+ bench_offset(bench_qwen)]
 ```
 
-Pure PyTorch, no graph, no message passing. Data is a flat in-memory table of
-interactions (`interactions.py`).
+Data is a flat in-memory table of interactions (`interactions.py`).
 
 ## Toolchain
 
-- Python >= 3.12 with [`uv`](https://github.com/astral-sh/uv); scripts use PEP 723
-  shebangs and run via `uv run`.
+- Python >= 3.12 with [`uv`](https://github.com/astral-sh/uv); run via `uv run`.
 - `torch_measure`: private dep (`github.com/aims-foundations/torch_measure`)
   providing `list_datasets()` / `load(name)` over 16 benchmarks.
 
